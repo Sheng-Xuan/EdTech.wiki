@@ -12,3 +12,7 @@ Week 4 (2/9 - 8/9)
 Week 5 (9/9 - 15/9)
 - Config Ngnix on VM
 - Frontend login and register UI skeleton and functionality
+
+Week 6 (16/9 - 22/9)
+- Integrate login/register frontend/backend
+- Tool publishing page
