@@ -21,12 +21,22 @@ Recess Break
 
 Week 7 (30/9 - 6/10)
 - Add image uploader module
-- 
+- Setup server image serving configuration
 
 Week 8 (7/10 - 13/10)
+- Fix bugs
 
 Week 9 (14/10 - 20/10)
+- Add tool page
+- Add categories for tools
+- Add global notification
 
 Week 10 (21/10 - 27/10)
+- Add review page with review editor (Quill editor)
 
 Week 11 (28/10 - 3/11)
+- Add home page with carousel component and search feature
+- Add a list page to show search result
+
+Week 12 (4/11 - 10-11)
+- Write CA report
