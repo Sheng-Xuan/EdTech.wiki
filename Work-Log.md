@@ -38,5 +38,10 @@ Week 11 (28/10 - 3/11)
 - Add home page with carousel component and search feature
 - Add a list page to show search result
 
-Week 12 (4/11 - 10-11)
+Week 12 (4/11 - 10/11)
 - Write CA report
+
+Week 13 (11/11 - 17/11)
+- Responsive design UI adjustment
+- Add 'website' field for tools
+- Add 'rateCount' and 'averageRating' fields for tools to reduce db accessing cost.
