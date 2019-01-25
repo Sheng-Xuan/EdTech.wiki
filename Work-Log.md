@@ -1,3 +1,4 @@
+**2018/2019 Semester 1**
 Week 1-3
 - Software Design
 - Software Requirements
@@ -45,3 +46,12 @@ Week 13 (11/11 - 17/11)
 - Responsive design UI adjustment
 - Add 'website' field for tools
 - Add 'rateCount' and 'averageRating' fields for tools to reduce db accessing cost.
+
+**2018/2019 Semester 2**
+
+Week 1
+- add and config Travis CI to this repo
+
+Week 2
+- Add admin dashboard page with API needed
+- Upgrade to Angular 7 for faster build speed
